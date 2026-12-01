@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You 🤎</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #38251e, #100d0c 65%);
+  color: #fff0e8;
+  font-family: Georgia, serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 22px;
+}
+
+.page {
+  display: none;
+  width: 100%;
+  max-width: 430px;
+  min-height: 80vh;
+  text-align: center;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  animation: appear 0.8s ease;
+}
+
+.page.active { display: flex; }
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+  color: #e8c5a8;
+  font-size: 36px;
+  margin-bottom: 18px;
+}
+
+p {
+  font-size: 19px;
+  line-height: 1.8;
+}
+
+.hearts {
+  font-size: 34px;
+  margin: 18px 0;
+  letter-spacing: 12px;
+}
+
+.hint {
+  font-size: 15px;
+  color: #c9a995;
+  margin-bottom: 22px;
+}
+
+.fingerprint {
+  background: transparent;
+  border: 2px solid #9c725c;
+  border-radius: 50%;
+  width: 105px;
+  height: 105px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 0 25px #8b513b55;
+}
+
+.fingerprint svg {
+  width: 65px;
+  height: 65px;
+  fill: none;
+  stroke: #e8c5a8;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
+.letter {
+  border: 1px solid #75513e;
+  border-radius: 18px;
+  padding: 25px 20px;
+  background: #1b1411cc;
+  box-shadow: 0 0 25px #0008;
+  width: 100%;
+  text-align: left;
+  line-height: 1.9;
+  font-size: 18px;
+}
+
+.letter .from {
+  color: #d5a98c;
+  font-style: italic;
+  margin-bottom: 22px;
+}
+
+.heart-button {
+  border: none;
+  background: transparent;
+  font-size: 48px;
+  cursor: pointer;
+  margin-top: 25px;
+  animation: beat 1.2s infinite;
+}
+
+@keyframes beat {
+  50% { transform: scale(1.15); }
+}
+
+.tamil-letter {
+  width: 100%;
+  background: #1b1411cc;
+  border: 1px solid #75513e;
+  border-radius: 18px;
+  padding: 22px 18px;
+  font-family: "Noto Serif Tamil", "Latha", serif;
+  font-size: 17px;
+  line-height: 2;
+  text-align: left;
+}
+
+.tamil-letter p { font-size: 17px; }
+</style>
+</head>
+
+<body>
+
+<section class="page active" id="page1">
+  <h1>Thangoooo 🥺</h1>
+  <p>I have something to tell you...</p>
+  <div class="hearts">🖤🤎</div>
+  <div class="hint">Touch the fingerprint below</div>
+
+  <button class="fingerprint" onclick="showPage(2)" aria-label="Open">
+    <svg viewBox="0 0 64 64">
+      <path d="M32 8 C18 8 10 18 10 31"/>
+      <path d="M32 14 C21 14 15 22 15 32"/>
+      <path d="M32 20 C24 20 20 26 20 34"/>
+      <path d="M32 8 C46 8 54 18 54 31"/>
+      <path d="M32 14 C43 14 49 22 49 32"/>
+      <path d="M32 20 C40 20 44 26 44 34"/>
+      <path d="M26 31 C26 26 28 24 32 24 C36 24 38 27 38 32"/>
+      <path d="M25 38 C25 47 23 52 20 56"/>
+      <path d="M32 34 C32 44 31 51 29 57"/>
+      <path d="M39 38 C39 46 41 52 44 56"/>
+      <path d="M15 39 C15 46 13 50 11 53"/>
+      <path d="M49 39 C49 46 51 50 53 53"/>
+    </svg>
+  </button>
+</section>
+
+<section class="page" id="page2">
+  <div class="letter">
+    <div class="from">From Your Lover,<br>Maari (Brownie)</div>
+    <p>My Dearest Love,</p>
+    <p>
+      Because of the confusion in my heart and mind,
+      I unknowingly made mistakes.
+      This is a humble letter asking for your forgiveness.
+    </p>
+  </div>
+
+  <button class="heart-button" onclick="showPage(3)">🤎</button>
+</section>
+
+<section class="page" id="page3">
+  <div class="tamil-letter">
+    <p>
+      என்னை மன்னிச்சிருமா Sorry....<br>
+      நான்தான் ஒரு Overthinker-னு தெரியும்ல...
+      கண்டத போட்டு குழப்பிக்கிட்டேன்...<br>
+      நான் எங்க போகப் போறேன் உன்னை விட்டு...
+      உன் கூடதான் இருப்பேன் 🫂...
+      உன் பக்கத்துலதான் இருப்பேன் 😗...<br>
+      அப்படியே நம்ம பிரிஞ்சாலும்...
+      நம்ம நினைவுகள் பிரியாது....<br>
+      எனக்கு எப்பவும் நீதான், உனக்கு எப்பவும் நான்தான் செல்லோ 🙈...<br>
+      அப்புறம்...
+    </p>
+
+    <p>
+      இந்த பாவப்பட்ட பையன்...
+      அறிந்தும் அறியாமலும், தெரிந்தும் தெரியாமலும் செய்த தவறுகளை
+      மன்னிக்க வேண்டும் என்று மிக மிகத் தாழ்மையுடன் கேட்டுக்கொள்கிறேன்
+      my everything 😭🤌🏼🤎🖤....
+    </p>
+
+    <p>
+      இந்த Brown heart-உம் Black heart-உம் எப்படி நம்ம Keyboard-ல
+      ஒண்ணா இருக்கோ...
+      அதே மாதிரி நாமளும் ஒண்ணா இருந்து சாதிச்சுக் காட்டுவோம்னு
+      மிகப் பெருமையோடும் மிக ஆணவத்தோடும் சொல்கிறேன்
+      🤌🏼😭👺😼
+    </p>
+  </div>
+</section>
+
+<script>
+function showPage(number) {
+  document.querySelectorAll(".page").forEach(function(page) {
+    page.classList.remove("active");
+  });
+  document.getElementById("page" + number).classList.add("active");
+}
+</script>
+
+</body>
+</html>
